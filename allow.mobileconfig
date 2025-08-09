@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" 
+"http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.applicationaccess</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadIdentifier</key>
+            <string>com.example.allowall</string>
+            <key>PayloadUUID</key>
+            <string>REPLACE-WITH-YOUR-UUID</string>
+            <key>PayloadDisplayName</key>
+            <string>Allow All Restrictions</string>
+
+            <!-- Accessibility & UI -->
+            <key>allowAssistiveTouch</key><true/>
+            <key>allowVoiceOver</key><true/>
+            <key>allowZoom</key><true/>
+            <key>allowInvertColors</key><true/>
+            <key>allowIncreaseContrast</key><true/>
+            <key>allowReduceMotion</key><true/>
+            <key>allowReduceTransparency</key><true/>
+            <key>allowMonoAudio</key><true/>
+            <key>allowClosedCaptioning</key><true/>
+            <key>allowGuidedAccess</key><true/>
+            <key>allowControlCenterInApps</key><true/>
+            <key>allowNotificationCenterInApps</key><true/>
+
+            <!-- Apps -->
+            <key>allowAppInstallation</key><true/>
+            <key>allowUIAppInstallation</key><true/>
+            <key>allowAppRemoval</key><true/>
+            <key>allowWebDistributionAppInstallation</key><true/>
+            <key>allowEnterpriseAppTrust</key><true/>
+            <key>allowEnterpriseBookBackup</key><true/>
+            <key>allowEnterpriseBookMetadataSync</key><true/>
+            <key>allowBookstore</key><true/>
+            <key>allowiTunes</key><true/>
+            <key>allowiTunesStore</key><true/>
+            <key>allowInAppPurchases</key><true/>
+            <key>allowManagedAppsCloudSync</key><true/>
+
+            <!-- Device Features -->
+            <key>allowCamera</key><true/>
+            <key>allowScreenshot</key><true/>
+            <key>allowScreenShot</key><true/>
+            <key>allowVideoConferencing</key><true/>
+            <key>allowDictation</key><true/>
+            <key>allowSiri</key><true/>
+            <key>allowAssistant</key><true/>
+            <key>allowPasscodeModification</key><true/>
+            <key>allowWallpaperModification</key><true/>
+            <key>allowDeviceNameModification</key><true/>
+            <key>allowKeyboardShortcuts</key><true/>
+            <key>allowPredictiveKeyboard</key><true/>
+            <key>allowSpellCheck</key><true/>
+            <key>allowAutoCorrection</key><true/>
+            <key>allowQuickPathKeyboard</key><true/>
+            <key>allowKeyboardLookup</key><true/>
+            <key>allowMusicService</key><true/>
+            <key>allowAirPlayIncomingRequests</key><true/>
+            <key>allowAirPlay</key><true/>
+            <key>allowAirDrop</key><true/>
+            <key>allowBluetoothSharing</key><true/>
+            <key>allowUSBRestrictedMode</key><true/>
+            <key>allowNearbyInteraction</key><true/>
+            <key>allowRemoteScreenObservation</key><true/>
+            <key>allowThirdPartyKeyboard</key><true/>
+            <key>allowOnDeviceTranslation</key><true/>
+
+            <!-- Networking -->
+            <key>allowVPNCreation</key><true/>
+            <key>allowCellularPlanModification</key><true/>
+            <key>allowPersonalHotspot</key><true/>
+            <key>allowAirPrint</key><true/>
+            <key>allowAirPrintCredentialsStorage</key><true/>
+            <key>allowAirPrintiBeaconDiscovery</key><true/>
+            <key>allowCloudPrivateRelay</key><true/>
+
+            <!-- Cloud & Sync -->
+            <key>allowCloudBackup</key><true/>
+            <key>allowCloudDocumentSync</key><true/>
+            <key>allowCloudKeychainSync</key><true/>
+            <key>allowSharedStream</key><true/>
+            <key>allowPhotoStream</key><true/>
+            <key>allowSharedAlbums</key><true/>
+            <key>allowiCloudDrive</key><true/>
+            <key>allowiCloudDesktopAndDocuments</key><true/>
+
+            <!-- Security -->
+            <key>allowEraseContentAndSettings</key><true/>
+            <key>allowFindMyDevice</key><true/>
+            <key>allowFindMyFriends</key><true/>
+            <key>allowUntrustedTLSPrompt</key><true/>
+            <key>allowSharedDevice</key><true/>
+            <key>allowAuthenticationBeforeAutoFill</key><true/>
+            <key>allowDiagnosticsSubmission</key><true/>
+
+            <!-- Screen Time Overrides -->
+            <key>allowEnablingRestrictions</key><true/>
+            <key>allowAddingGameCenterFriends</key><true/>
+            <key>allowMultiplayerGaming</key><true/>
+            <key>allowGameCenter</key><true/>
+            <key>allowMusicStore</key><true/>
+            <key>allowMovies</key><true/>
+            <key>allowTVShows</key><true/>
+            <key>allowExplicitContent</key><true/>
+            <key>allowPodcasts</key><true/>
+            <key>allowNews</key><true/>
+
+            <!-- Apple Intelligence (iOS 18+) -->
+            <key>allowGenmoji</key><true/>
+            <key>allowImagePlayground</key><true/>
+            <key>allowExternalIntelligenceIntegrations</key><true/>
+            <key>allowAppleIntelligenceReports</key><true/>
+            <key>allowSafariSummary</key><true/>
+            <key>allowMailSmartReplies</key><true/>
+            <key>allowNotesTranscription</key><true/>
+            <key>allowVisualIntelligenceSummary</key><true/>
+
+            <!-- Managed Data Flow -->
+            <key>allowOpenFromManagedToUnmanaged</key><true/>
+            <key>allowOpenFromUnmanagedToManaged</key><true/>
+            <key>allowManagedToWriteUnmanagedContacts</key><true/>
+            <key>allowUnmanagedToWriteManagedContacts</key><true/>
+
+            <!-- Misc -->
+            <key>allowBluetoothModification</key><true/>
+            <key>allowDiagnosticsSubmission</key><true/>
+        </dict>
+    </array>
+</dict>
+</plist>
